@@ -1,0 +1,18 @@
+{
+  "group_id": "bdeac80dc2cd445ba50dcd0c7d3d3c4994a3645f",
+  "document_id": "bdeac80dc2cd445ba50dcd0c7d3d3c4994a3645f",
+  "brand_id": "f403197bda9365ba4b30f8bc6046e4be6a4c3611",
+  "txt_file": "recipients.txt",
+  "csrf_token": "8b1974ab5585defd45583cf14cc22ec8453657e0a5180cb7d1eab8c8deb02985",
+  "bearer_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcGlCZWFyZXJUb2tlbiI6ImQxNzUxZTU3MWZkMzAzNzMzYTMwMDVhZmFhMTM4NzIxNjI5ZWRiMWNmYjMzYTg5MWMzZTQ0NjlkYTNiOTBiNjQ5YmJjNzBlY2I4ZjczYTcyYWYzYTk5ZGU5MzNiZmFjOGEyNzYyNjUyZWQ4MGM1OTIzN2M4ZWM2ZjUwOGI3YmFmOjAzNzZhYzdhYzYwYzZiOGM0NDJhYzgzZDNiMjllZDM3IiwidXNlck5hbWUiOiIxNzY1MGZmZjM5MWQyMmM2ODg2ODdmYTI4NzZjNGQzZTAwZjNkOGMyOjBmYWRkNzNlZDg4M2NhZTUzNWE3YWIxMTQyYzA1NjRkIiwib3JpZ2luYWxfaWF0IjoxNzU3MTUyNTc2MTc2LCJ1c2VySWQiOiJjNjQxNWNkZDk5ZmQ0OWI4ODQzNzYyNzhlNTIxNDVkNmJjMDhjNzhkIiwiaXNBaXJTbGF0ZSI6dHJ1ZSwiaXNQYWlkIjpmYWxzZSwiaWF0IjoxNzU3MTU0NzM3LCJleHAiOjE3NTcyNDExMzd9.rsBuMkedS_WS-GM7Wn7D9lfaYKonEFRX5Ve9mPSCmq8",
+  "cookies": 
+  "email_settings": {
+    "subject": "Document Signing Request", 
+    "message": "Please review and sign the attached document.",
+    "expiration_days": 30,
+    "sender_email": "error505ok@gmail.com"
+  },
+  "delay_range": [2, 5],
+  "batch_size": 10,
+  "batch_delay": 60
+}
